@@ -1,3 +1,7 @@
+## Latest version
+### Version 1.2.5 12-2020:
+* Changed the support site to: [GitHub](https://github.com/MetalWorkerTools/CNCR)
+## Previous versions
 ### Version 1.2.3 11-2020:
 * Added support for a Wi-Fi connected grbl_ESP32 controller.
 * Added an option to start in the Setup task for those who want to do referencing at startup.
