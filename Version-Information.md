@@ -1,5 +1,5 @@
 ## Latest version
-###Version 1.2.9 03-2021:
+### Version 1.2.9 03-2021:
 * Added a PSteps task to rotate the rotary table at evenly spaced positions from a settable starting point.
 
 ## Previous versions
