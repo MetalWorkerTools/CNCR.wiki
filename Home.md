@@ -11,7 +11,7 @@
 Thinking about CNC a Lathe, checkout [CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H) available from the Microsoft Store.  
 <p>&nbsp;</p>
 
-## Version 1.2.5 is released on 12-2020  
+## Version 1.2.9 is released on 03-2021  
 
 ### New in this version:
 * Changed the support site to GitHub.
