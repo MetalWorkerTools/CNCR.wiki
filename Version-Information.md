@@ -1,8 +1,10 @@
 ## Latest version
-### Version 1.2.9 03-2021:
-* Added a PSteps task to rotate the rotary table at evenly spaced positions from a settable starting point.
+##Version 1.2.11 03-2021:
+* Fixed bug, trial version not working any more.
 
 ## Previous versions
+### Version 1.2.9 03-2021:
+* Added a PSteps task to rotate the rotary table at evenly spaced positions from a settable starting point.
 ### Version 1.2.7 01-2021:
 * Added user settable macro’s for locking and unlocking the table using a second stepper.### Version 1.2.5 12-2020:
 * Changed the support site to: [GitHub](https://github.com/MetalWorkerTools/CNCR)
