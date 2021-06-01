@@ -4,7 +4,7 @@
 
 [CNCR](https://www.microsoft.com/store/apps/9N7HPG47XK0G) is available from the Microsoft Store.  
 
-Thinking about CNC a Lathe, checkout [CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H) available from the Microsoft Store.  
+Thinking about CNC a Lathe, checkout [CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H) from the Microsoft Store.  
 <p>&nbsp;</p> 
 
 ## Use [**Issues**](https://github.com/MetalWorkerTools/CNCR/issues) to report a bug or request a feature 
