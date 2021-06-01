@@ -2,15 +2,12 @@
 [CNCR](https://www.microsoft.com/store/apps/9N7HPG47XK0G) is optimized to run on a small 7" touch screen. The supported controller is GRBL version 1.1 (or compatible grblHAL, grbl_ESP32), a free open source controller based on affordable Arduino hardware. The controller can be connected by USB, Bluetooth or a (wireless) network. If you ever wanted to CNC your rotary table, this is the easy and affordable way to do it.  
 [CNCR](https://www.microsoft.com/store/apps/9N7HPG47XK0G) is also provided as a 30 days trial version. The trial version is a full version without limitations. Check the License Information task for more information.  
 
-[CNCR](https://www.microsoft.com/store/apps/9N7HPG47XK0G) is available from the Microsoft Store.
+[CNCR](https://www.microsoft.com/store/apps/9N7HPG47XK0G) is available from the Microsoft Store.  
+
+Thinking about CNC a Lathe, checkout [CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H) available from the Microsoft Store.  
 <p>&nbsp;</p> 
 
 ## Use [**Issues**](https://github.com/MetalWorkerTools/CNCR/issues) to report a bug or request a feature 
-<p>&nbsp;</p>
-
-Thinking about CNC a Lathe, checkout [CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H) available from the Microsoft Store.  
-<p>&nbsp;</p>
-
 ## Version 1.2.11 is released on 03-2021  
 
 ### New in this version:
