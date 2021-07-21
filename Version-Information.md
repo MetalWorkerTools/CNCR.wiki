@@ -1,7 +1,7 @@
 ## Latest version
 ### Version 1.2.15 07-2021:
 * Added External Control so CNCR can be controlled by other applications. See the Setup ExtCtrl task for more information
-* Added user macro settings to the Setup GRBL task for the Grbl_ESP32 controller
+* Added user macro settings to the Setup GRBL task for the Grbl_ESP32_R controller
 * Added unlocking the table before moving even if AutoLock is not active
 * Fixed headers in the Setup Grbl task
 * Fixed SPT button not working for some tasks
