@@ -21,7 +21,7 @@ I can’t get a new version released by Microsoft that has a trial option and us
 * Added support for a Wi-Fi connected grbl_ESP32 controller.
 * Added an option to start in the Setup task for those who want to do referencing at startup.
 * Added a Select Previous Task (SPT) button to the Setup and Setup Grbl task to select the previous task.
-# Version 1.2.1 08-2020:
+### Version 1.2.1 08-2020:
 * Added an Automatic Tool Change (ATC) task. Read the chapter ATC and Setup ATC for more information.
 *  Extended the Hardware Compatibility list, read the chapter Hardware Compatibility for more information.
 ### Version 1.0.31 07-2020:
