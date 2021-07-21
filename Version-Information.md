@@ -1,8 +1,19 @@
-## Latest version
-##Version 1.2.11 03-2021:
+# Latest version
+## Version 1.2.15 07-2021:
+* Added External Control so CNCR can be controlled by other applications. See the Setup ExtCtrl task for more information
+* Added user macro settings to the Setup GRBL task for the Grbl_ESP32 controller
+* Added unlocking the table before moving even if AutoLock is not active
+* Fixed headers in the Setup Grbl task
+* Fixed SPT button not working for some tasks
+* Fixed bug not showing the settings when starting in the Setup Grbl task
+
+# Previous versions
+## Version 1.2.13 04-2021:
+I can’t get a new version released by Microsoft that has a trial option and usage license options. To avoid wasting any more time I have decided to drop the one year and permanent usage licenses. All (new) owners of and app license can use the app without limitations.
+
+## Version 1.2.11 03-2021:
 * Fixed bug, trial version not working any more.
 
-## Previous versions
 ### Version 1.2.9 03-2021:
 * Added a PSteps task to rotate the rotary table at evenly spaced positions from a settable starting point.
 ### Version 1.2.7 01-2021:
