@@ -7,8 +7,14 @@ Thinking about CNC a Lathe, checkout [CNCL](https://www.microsoft.com/store/apps
 <p>&nbsp;</p> 
 
 ## Use [**Issues**](https://github.com/MetalWorkerTools/CNCR/issues) to report a bug or request a feature 
-## Version 1.2.11 is released on 03-2021  
+## Version 1.2.15 is released on 07-2021  
 
 ### New in this version:
-* Fixed bug, trial version not working any more.  
+* Added External Control so CNCR can be controlled by other applications. See the _Setup ExtCtrl_ task for more information
+* Added user macro settings to the _Setup GRBL_ task for the Grbl_ESP32 controller
+* Added unlocking the table before moving even if _AutoLock_ is not active
+* Fixed headers in the _Setup Grbl_ task
+* Fixed _SPT_ button not working for some tasks
+* Fixed bug not showing the settings when starting in the _Setup Grbl_ task
+ 
 
