@@ -7,4 +7,4 @@ Thinking about CNC a Lathe, checkout [CNCL](https://www.microsoft.com/store/apps
 <p>&nbsp;</p> 
 
 ## Use [**Issues**](https://github.com/MetalWorkerTools/CNCR/issues) to report a bug or request a feature 
-## Version [1.2.17](https://github.com/MetalWorkerTools/CNCR/wiki/Version-Information#version-1217-01-2022) is released on 07-2021
+## Version [1.2.17](https://github.com/MetalWorkerTools/CNCR/wiki/Version-Information#version-1217-01-2022) is released on 01-2022
