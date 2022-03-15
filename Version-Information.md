@@ -1,5 +1,5 @@
 ## Latest version
-### Version 1.2.19 01-2022:
+### Version 1.2.19 03-2022:
 * Fixed bug not always saving settings when changing tasks.
 ## Previous versions
 ### Version 1.2.17 01-2022:
