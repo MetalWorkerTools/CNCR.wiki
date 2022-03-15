@@ -1,7 +1,9 @@
 ## Latest version
+### Version 1.2.19 01-2022:
+* Fixed bug not always saving settings when changing tasks.
+## Previous versions
 ### Version 1.2.17 01-2022:
 * Fixed bug not unlocking the rotarytable before referencing.
-## Previous versions
 ### Version 1.2.15 07-2021:
 * Added External Control so CNCR can be controlled by other applications. See the Setup ExtCtrl task for more information
 * Added user macro settings to the Setup GRBL task for the Grbl_ESP32_R controller
