@@ -1,4 +1,9 @@
-## Latest version
+## Version information  
+### Version 1.2.23 12-2022:
+* Added a StartPosition to the Steps task.
+* Added a checkbox to select max rate for all tasks.
+* Added a GotoStart button to the Steps and Psteps task (go to the startposition - 10° and than back to the start position) for eliminating backlash.
+* Fixed bug some PC's configured to use a comma (,) as decimal separator (Country depended), are unable to connect to the controller.
 ### Version 1.2.21 09-2022:
 * Added a menu structure to Select Device in the Setup task
 * Fixed bug not saving the CW/CCW setting in the Steps and PSteps task.
