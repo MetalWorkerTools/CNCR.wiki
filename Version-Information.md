@@ -1,4 +1,6 @@
-## Version information  
+## Version information 
+### Version 1.2.25 10-2024: 
+* Fixed the speed in the constant speed task that was not always constant.
 ### Version 1.2.23 12-2022:
 * Added a StartPosition to the Steps task.
 * Added a checkbox to select max rate for all tasks.
