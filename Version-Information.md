@@ -1,4 +1,6 @@
 ## Version information 
+### Version 1.2.27 12-2025:  
+* Changed the background color of the Start Position to orange when the Start Position is not zero in the Steps and Pstepstask.
 ### Version 1.2.25 10-2024: 
 * Fixed the speed in the constant speed task that was not always constant.
 ### Version 1.2.23 12-2022:
