@@ -1,4 +1,6 @@
 ## Version information 
+### Version 1.3.1 12-2026:
+* Added support of FluidNC and uCNC firmware.
 ### Version 1.2.27 12-2025:  
 * Changed the background color of the Start Position to orange when the Start Position is not zero in the Steps and Pstepstask.
 ### Version 1.2.25 10-2024: 
