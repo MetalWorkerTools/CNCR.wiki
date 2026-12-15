@@ -1,5 +1,6 @@
 [Home](https://github.com/MetalWorkerTools/CNCR/wiki)  
 [Hardware compatibility list](https://github.com/MetalWorkerTools/CNCR/wiki/Hardware-Compatibility-List)  
+[Firmware setup information](https://github.com/MetalWorkerTools/CNCR/wiki/Firmware-setup-information)  
 [Version information](https://github.com/MetalWorkerTools/CNCR/wiki/Version-Information)  
 [Known issues](https://github.com/MetalWorkerTools/CNCR/wiki/Known-issues)  
 [Privacy policy](https://github.com/MetalWorkerTools/CNCR/wiki/Privacy-Policy)  
