@@ -1,15 +1,26 @@
-Some firmware needs a specific compiler setup to make the firmware more compatible with the original Grbl firmware. For most compilers the is a lot of information on how to setup and compile the firmware. I could not find information on how to setup and compile uCNC. So next month I will make a YouTube video showing how to setup and compile uCNC using the uCNC web config.   
+Some firmware needs a specific compiler setup to make the firmware more compatible with the original Grbl firmware. For most compilers the is a lot of information on how to setup and compile the firmware. I could not find information on how to setup and compile uCNC. So I will make a YouTube video showing how to setup and compile uCNC using the uCNC web config.   
 There is more compatible firmware than the list below but testing them all is not feasible.  
+
+
+## grbl_ESP32  
+For Homing, a GRBL compiler option has to be set in the GRBL config.h file and the GRBL controller has to be flashed again.
+#define HOMING_SINGLE_AXIS_COMMANDS // Default disabled. Uncomment to enable.   Read the [WiKi](https://github.com/bdring/Grbl_Esp32/wiki) for more information.   
+## grbl_ESP32_R 
+For Homing, a GRBL compiler option has to be set in the GRBL config.h file and the GRBL controller has to be flashed again.
+#define HOMING_SINGLE_AXIS_COMMANDS // Default disabled. Uncomment to enable.  
+Read the [WiKi](https://github.com/MetalWorkerTools/Grbl_Esp32_R/wiki) for more information.  
 
 ## GRBL  
 No specific setup needed. Read the [WiKi](https://github.com/gnea/grbl/wiki) for more information.   
 
-## GRBL-L  
-No specific setup needed. Read the [WiKi](https://github.com/MetalWorkerTools/grbl-L) for more information.  
-
-## GRBL-L-Mega  
-No specific setup needed. Read the [WiKi](https://github.com/MetalWorkerTools/grbl-L-Mega) for more information.  
-
+## GRBL-L
+For Homing, a GRBL compiler option has to be set in the GRBL config.h file and the GRBL controller has to be flashed again.
+#define HOMING_SINGLE_AXIS_COMMANDS // Default disabled. Uncomment to enable.
+Read the [WiKi](https://github.com/MetalWorkerTools/grbl-L) for more information.  
+## GRBL-L-Mega 
+For Homing, a GRBL compiler option has to be set in the GRBL config.h file and the GRBL controller has to be flashed again.
+#define HOMING_SINGLE_AXIS_COMMANDS // Default disabled. Uncomment to enable. 
+Read the [WiKi](https://github.com/MetalWorkerTools/grbl-L-Mega) for more information.  
 ## uCNC  
 I will make a video showing how to setup and use the uCNC web config. Read the [WiKi](https://github.com/Paciente8159/uCNC/wiki) for more information.  
 
@@ -24,16 +35,8 @@ These settings are needed for compatibility reasons. You need to add these lines
 
 ## FluidNC  
 No specific setup needed. Read the [WiKi](http://wiki.fluidnc.com/en/home) for more information. 
-
-## grblESP32  
-No specific setup needed. Read the [WiKi](https://github.com/bdring/Grbl_Esp32/wiki) for more information.   
-
-## grbl_ESP32_R  
-No specific setup needed. Read the [WiKi](https://github.com/MetalWorkerTools/Grbl_Esp32_R/wiki) for more information.
-
 ## grblHAL
 No specific setup needed. Read the [WiKi](https://github.com/grblHAL) for more information.  
-
 ## First steps after flashing any firmware  
 **First power cycle the board** by disconnecting the board from the computer. Than connect the board using a **USB connection and a serial console**. The Arduino serial monitor is perfect for this task. Request a status update by sending a _?_  command. If the status reports an alarm state, try clearing the alarm by sending a _ctrl X_ command. Update the status and check the alarm state has gone. If not, the status probably shows some information about the problem.  
 Some boards (uCNC) requite a full reset of the settings after a firmware update. They will request to send a _$rst=*_ command. If so, you have to send this command. Beware, all settings will be reset to their default values.  
