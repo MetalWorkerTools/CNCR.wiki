@@ -5,7 +5,7 @@ Grbl_ESP32_R | v1.3a | HP | F | Espressif | ESP32 WROOM devkit V01 | U,W,Bt
 Grbl_ESP32 | v1.3a | H | F | Espressif | ESP32 WROOM devkit V01 | U,W,Bt
 FluidNC | v4.0.1 | H | F | Espressif | ESP32 WROOM devkit V01 | W
 uCNC | v1.17.4 | H | F | Raspberry | RP2040 | U, We 
-uCNC | v1.17.4 | H | F | Espressif | ESP32 WROOM devkit V01 | U,W  
+uCNC | v1.17.3 | H | F | Espressif | ESP32 WROOM devkit V01 | U,W  
 uCNC | v1.17.4 | H | F | Atmel | SAMD21 | We 
 GRBL-L | v1.3 | H | F | Atmel | Arduino Uno R3 | U,We,Bte
 GRBL-L | v1.3 | H | F | Atmel | Arduino Uno R3 Wi-Fi R3 RobotDyn | U,W
